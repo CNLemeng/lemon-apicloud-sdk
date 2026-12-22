@@ -10,7 +10,7 @@ import com.nhsoft.neptune.api.domain.ExchangeCardTypeDetailVOModel;
 import java.util.*;
 
 /**
- * read_27请求类
+ * read_28请求类
  * 查看次卡类型详情
  */
 public class ArgusExchangeCardTypeReadRequest implements ApiCloudRequest<ExchangeCardTypeIdDTOModel, ExchangeCardTypeDetailVOModel> {

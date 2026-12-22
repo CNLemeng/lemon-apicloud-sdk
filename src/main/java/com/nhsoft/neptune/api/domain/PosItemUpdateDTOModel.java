@@ -214,4 +214,6 @@ public class PosItemUpdateDTOModel extends ApiCloudObject {
     private String description;
     @ApiCloudField(value="商品编码", example="102200551", required=true)
     private Integer itemNum;
+    @ApiCloudField(value="新主供应商编号，省略或传 null 时不切换。商超须开启商品详情修改主供应商，管理中心门店原主供应商须未绑定合同，目标供应商须在该门店可用", example="456")
+    private Integer mainSupplierNum;
 }

@@ -18,7 +18,9 @@ import lombok.EqualsAndHashCode;
 @EqualsAndHashCode(callSuper = true)
 public class PurchaseOrderBatchReceiveDetailReqModel extends ApiCloudObject {
 
-    @ApiCloudField(value="item_num", example="1", required=true)
+    @ApiCloudField(value="purchase_order_detail_num", example="1")
+    private Integer purchaseOrderDetailNum;
+    @ApiCloudField(value="item_num", example="1")
     private Integer itemNum;
     @ApiCloudField(value="purchase_order_detail_lot_number", example="20261201")
     private String purchaseOrderDetailLotNumber;

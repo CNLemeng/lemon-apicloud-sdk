@@ -65,6 +65,10 @@ public class WmsOutBookVOModel extends ApiCloudObject {
     private List<String> outWarehouseFids;
     @ApiCloudField(value="快递单号", example="433957556526508")
     private String expressFid;
+    @ApiCloudField(value="request_order_source_id")
+    private String requestOrderSourceId;
+    @ApiCloudField(value="request_order_source_name")
+    private String requestOrderSourceName;
     @ApiCloudField(value="出库订单明细", example="")
     private List<WmsOutBookDetailVOModel> outWarehouseBookOrderDetails;
 }

@@ -13,7 +13,7 @@ import com.nhsoft.neptune.api.domain.AdjustmentOrderVOModel;
 import java.util.*;
 
 /**
- * findByOutBillNo请求类
+ * findByOutBillNo_2请求类
  * 根据外部单号查询库存调整单
  */
 public class InventoryAdjustmentFindbyoutbillnoRequest implements ApiCloudRequest<AdjustmentOrderFindByOutBilNoDTOModel, List<AdjustmentOrderVOModel>> {

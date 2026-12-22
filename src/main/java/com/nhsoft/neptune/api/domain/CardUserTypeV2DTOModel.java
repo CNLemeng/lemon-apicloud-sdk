@@ -77,4 +77,20 @@ public class CardUserTypeV2DTOModel extends ApiCloudObject {
     private BigDecimal maxSingleStore;
     @ApiCloudField(value="应用门店列表", example="")
     private List<Integer> branchNums;
+    @ApiCloudField(value="type_support_online_deposit")
+    private Boolean typeSupportOnlineDeposit;
+    @ApiCloudField(value="apply_item_type")
+    private Integer applyItemType;
+    @ApiCloudField(value="item_nums")
+    private List<Integer> itemNums;
+    @ApiCloudField(value="category_codes")
+    private List<String> categoryCodes;
+    @ApiCloudField(value="apply_base_item_type")
+    private Integer applyBaseItemType;
+    @ApiCloudField(value="base_item_spec_nums")
+    private List<String> baseItemSpecNums;
+    @ApiCloudField(value="base_item_categories")
+    private List<String> baseItemCategories;
+    @ApiCloudField(value="color")
+    private String color;
 }

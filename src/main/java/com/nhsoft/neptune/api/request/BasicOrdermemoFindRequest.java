@@ -13,7 +13,7 @@ import com.nhsoft.neptune.api.domain.OrderMemoVOModel;
 import java.util.*;
 
 /**
- * find_50请求类
+ * find_53请求类
  * 单据附加备注查询
  */
 public class BasicOrdermemoFindRequest implements ApiCloudRequest<OrderMemoFindDTOModel, List<OrderMemoVOModel>> {

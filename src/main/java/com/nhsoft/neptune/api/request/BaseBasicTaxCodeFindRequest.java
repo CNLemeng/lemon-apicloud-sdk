@@ -13,7 +13,7 @@ import com.nhsoft.neptune.api.domain.TaxCodeVOModel;
 import java.util.*;
 
 /**
- * page请求类
+ * page_1请求类
  * 税收编码查询
  */
 public class BaseBasicTaxCodeFindRequest implements ApiCloudRequest<TaxCodeFindDTOModel, List<TaxCodeVOModel>> {

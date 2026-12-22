@@ -10,7 +10,7 @@ import com.nhsoft.neptune.api.domain.OrderMemoVOModel;
 import java.util.*;
 
 /**
- * save_38请求类
+ * save_41请求类
  * 单据附加备注新增
  */
 public class BasicOrdermemoSaveRequest implements ApiCloudRequest<OrderMemoSaveDTOModel, OrderMemoVOModel> {

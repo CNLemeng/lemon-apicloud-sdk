@@ -8,7 +8,7 @@ import com.nhsoft.neptune.api.domain.CustomizePackageOperateDTOModel;
 import java.util.*;
 
 /**
- * delete_5请求类
+ * delete_6请求类
  * 自选套餐删除
  */
 public class RetailCustomizepackageDeleteRequest implements ApiCloudRequest<CustomizePackageOperateDTOModel, Object> {

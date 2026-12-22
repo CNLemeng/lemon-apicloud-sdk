@@ -76,6 +76,8 @@ public class WholesaleOrderVOModel extends ApiCloudObject {
     private BigDecimal wholesaleOrderPaidMoney;
     @ApiCloudField(value="成本金额", example="240.0")
     private BigDecimal wholesaleOrderCostMoney;
+    @ApiCloudField(value="发货日期，格式：yyyy-MM-dd HH:mm:ss；选填，未传或为null时沿用原逻辑", example="2026-12-07 10:30:00")
+    private String wholesaleOrderSendTime;
     @ApiCloudField(value="拣货日期", example="2024-10-01 00:00:00")
     private String wholesaleOrderPickingTime;
     @ApiCloudField(value="订单明细", example="")

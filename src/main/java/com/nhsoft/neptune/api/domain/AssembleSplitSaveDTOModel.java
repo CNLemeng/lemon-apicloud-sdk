@@ -44,6 +44,10 @@ public class AssembleSplitSaveDTOModel extends ApiCloudObject {
     private String assembleSplitProducingDate;
     @ApiCloudField(value="操作人", example="", required=true)
     private String operatorName;
+    @ApiCloudField(value="外部单号", example="")
+    private String assembleSplitOutBillNo;
+    @ApiCloudField(value="uuid用于请求幂等", example="")
+    private String assembleSplitUuid;
     @ApiCloudField(value="明细", example="", required=true)
     private List<AssembleSplitSaveDetailDTOModel> assembleSplitDetails;
 }

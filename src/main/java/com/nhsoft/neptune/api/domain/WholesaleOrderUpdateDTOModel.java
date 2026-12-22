@@ -29,6 +29,10 @@ public class WholesaleOrderUpdateDTOModel extends ApiCloudObject {
     private String wholesaleOrderTransferType;
     @ApiCloudField(value="销售日期 格式：yyyy-MM-dd", example="2021-01-18", required=true)
     private String wholesaleOrderDate;
+    @ApiCloudField(value="发货日期，格式：yyyy-MM-dd HH:mm:ss；选填，未传或为null时沿用原逻辑")
+    private String wholesaleOrderSendTime;
+    @ApiCloudField(value="拣货日期，格式：yyyy-MM-dd HH:mm:ss；选填，未传或为null时沿用原逻辑")
+    private String wholesaleOrderPickingTime;
     @ApiCloudField(value="批发订单号")
     private String wholesaleOrderBillNo;
     @ApiCloudField(value="外部流水号(最大长度32)", example="A0001")

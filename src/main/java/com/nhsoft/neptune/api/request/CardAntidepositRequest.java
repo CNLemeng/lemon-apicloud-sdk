@@ -11,7 +11,7 @@ import java.util.*;
 
 /**
  * cardOnlineAntiDeposit请求类
- * 反存款
+ * 储值卡反存款
  */
 public class CardAntidepositRequest implements ApiCloudRequest<CardAntiDepositDTOModel, CardOnlineAntiDepositDTOModel> {
 

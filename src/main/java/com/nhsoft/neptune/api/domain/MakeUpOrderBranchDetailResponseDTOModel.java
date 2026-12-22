@@ -42,4 +42,8 @@ public class MakeUpOrderBranchDetailResponseDTOModel extends ApiCloudObject {
     private BigDecimal itemMakeUpMoney;
     @ApiCloudField(value="item_lot_number", example="20260101")
     private String itemLotNumber;
+    @ApiCloudField(value="item_tax")
+    private BigDecimal itemTax;
+    @ApiCloudField(value="item_tax_money")
+    private BigDecimal itemTaxMoney;
 }

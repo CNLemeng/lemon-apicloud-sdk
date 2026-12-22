@@ -8,7 +8,7 @@ import com.nhsoft.neptune.api.domain.ExchangeCardTypeIdDTOModel;
 import java.util.*;
 
 /**
- * delete_9请求类
+ * delete_10请求类
  * 删除次卡类型
  */
 public class ArgusExchangeCardTypeDeleteRequest implements ApiCloudRequest<ExchangeCardTypeIdDTOModel, Object> {

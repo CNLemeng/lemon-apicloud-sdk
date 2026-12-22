@@ -32,6 +32,8 @@ public class ReceiveOrderDetailUpdateV2DTOModel extends ApiCloudObject {
     private String itemLotNumber;
     @ApiCloudField(value="生产日期 格式：yyyy-MM-dd", example="2021-01-20")
     private String itemProducingDate;
+    @ApiCloudField(value="到期日期 格式：yyyy-MM-dd", example="2027-06-01")
+    private String itemExpirationDate;
     @ApiCloudField(value="赠品单位", example="公斤")
     private String itemPresentUnit;
     @ApiCloudField(value="赠品数量（小数点3位）", example="1.0")

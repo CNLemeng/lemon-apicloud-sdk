@@ -24,6 +24,8 @@ public class ReceiveOrderUpdateV2DTOModel extends ApiCloudObject {
     private String receiveOrderOperator;
     @ApiCloudField(value="备注", example="备注信息")
     private String receiveOrderMemo;
+    @ApiCloudField(value="发票号", example="")
+    private String receiveOrderInvoiceNo;
     @ApiCloudField(value="采购单号", example="PO2030990000001")
     private String purchaseOrderFid;
     @ApiCloudField(value="receive_order_bill_no")

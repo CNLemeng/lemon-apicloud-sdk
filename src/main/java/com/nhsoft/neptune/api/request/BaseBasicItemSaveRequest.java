@@ -3,7 +3,7 @@ package com.nhsoft.neptune.api.request;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.nhsoft.neptune.ApiCloudRequest;
 import com.nhsoft.neptune.ApiCloudResponse;
-import com.nhsoft.neptune.api.domain.PosItemSaveDTOModel;
+import com.nhsoft.neptune.api.domain.PosItemCreateDTOModel;
 
 import com.nhsoft.neptune.api.domain.PosItemVOModel;
 
@@ -13,9 +13,9 @@ import java.util.*;
  * saveItem请求类
  * 新增商品档案
  */
-public class BaseBasicItemSaveRequest implements ApiCloudRequest<PosItemSaveDTOModel, PosItemVOModel> {
+public class BaseBasicItemSaveRequest implements ApiCloudRequest<PosItemCreateDTOModel, PosItemVOModel> {
 
-    private PosItemSaveDTOModel bizModel;
+    private PosItemCreateDTOModel bizModel;
 
     @Override
     public String method() {
@@ -28,12 +28,12 @@ public class BaseBasicItemSaveRequest implements ApiCloudRequest<PosItemSaveDTOM
     }
 
     @Override
-    public PosItemSaveDTOModel getBizModel() {
+    public PosItemCreateDTOModel getBizModel() {
         return bizModel;
     }
 
     @Override
-    public void setBizModel(PosItemSaveDTOModel bizModel) {
+    public void setBizModel(PosItemCreateDTOModel bizModel) {
         this.bizModel = bizModel;
     }
 

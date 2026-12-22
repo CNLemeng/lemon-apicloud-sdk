@@ -24,6 +24,10 @@ public class AssembleSplitVOModel extends ApiCloudObject {
     private Integer branchNum;
     @ApiCloudField(value="商品档案")
     private Integer itemNum;
+    @ApiCloudField(value="外部单号", example="")
+    private String assembleSplitOutBillNo;
+    @ApiCloudField(value="uuid用于请求幂等", example="")
+    private String assembleSplitUuid;
     @ApiCloudField(value="制单人", example="")
     private String assembleSplitCreator;
     @ApiCloudField(value="审核人", example="")

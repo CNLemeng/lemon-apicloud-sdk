@@ -8,7 +8,7 @@ import com.nhsoft.neptune.api.domain.DiscountCodeReadDTOModel;
 import java.util.*;
 
 /**
- * delete_14请求类
+ * delete_16请求类
  * 折扣码删除
  */
 public class DiscountCodeDeleteRequest implements ApiCloudRequest<DiscountCodeReadDTOModel, Void> {

@@ -10,7 +10,7 @@ import com.nhsoft.neptune.api.domain.DirectPurchaseReturnVOModel;
 import java.util.*;
 
 /**
- * audit_8请求类
+ * audit_9请求类
  * 供应商直退单审核
  */
 public class PurchaseDirectReturnAuditRequest implements ApiCloudRequest<DirectPurchaseReturnReadDTOModel, DirectPurchaseReturnVOModel> {

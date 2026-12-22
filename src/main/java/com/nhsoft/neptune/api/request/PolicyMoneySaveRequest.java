@@ -10,7 +10,7 @@ import com.nhsoft.neptune.api.domain.PolicyMoneyVOModel;
 import java.util.*;
 
 /**
- * save_28请求类
+ * save_31请求类
  * 超额奖励保存
  */
 public class PolicyMoneySaveRequest implements ApiCloudRequest<PolicyMoneySaveDTOModel, PolicyMoneyVOModel> {

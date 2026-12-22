@@ -10,7 +10,7 @@ import com.nhsoft.neptune.api.domain.ClientSettlementVOModel;
 import java.util.*;
 
 /**
- * read_30请求类
+ * read_32请求类
  * 客户结算单查询
  */
 public class SettlementClientReadRequest implements ApiCloudRequest<ClientSettlementReadDTOModel, ClientSettlementVOModel> {

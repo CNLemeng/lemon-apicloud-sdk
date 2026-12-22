@@ -11,7 +11,7 @@ import java.util.*;
 
 /**
  * cardOnlineAnticonsume请求类
- * 反消费
+ * 储值卡反消费
  */
 public class CardAnticonsumeRequest implements ApiCloudRequest<CardAntiConsumeSaveDTOModel, CardAntiConsumeVOModel> {
 

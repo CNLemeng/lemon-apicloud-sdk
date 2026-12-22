@@ -68,4 +68,6 @@ public class ReturnOrderDetailV2DTOModel extends ApiCloudObject {
     private BigDecimal detailLastPrice;
     @ApiCloudField(value="备注", example="备注信息")
     private String itemMemo;
+    @ApiCloudField(value="成本金额")
+    private BigDecimal itemCostMoney;
 }

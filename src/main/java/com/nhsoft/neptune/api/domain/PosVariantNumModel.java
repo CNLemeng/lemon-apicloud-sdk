@@ -13,6 +13,7 @@ import lombok.EqualsAndHashCode;
 
 /**
  * PosVariantNum模型
+ * 分级商品须同时传入 item_num 和 item_grade_num，普通商品只传 item_num。不传或为空时不按商品过滤。
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

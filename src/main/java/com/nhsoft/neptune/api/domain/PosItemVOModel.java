@@ -223,4 +223,6 @@ public class PosItemVOModel extends ApiCloudObject {
     private String description;
     @ApiCloudField(value="test_market_end_date")
     private String testMarketEndDate;
+    @ApiCloudField(value="store_item_supplier")
+    private PosItemSupplierDTOModel storeItemSupplier;
 }

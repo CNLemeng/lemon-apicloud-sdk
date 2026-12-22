@@ -28,4 +28,8 @@ public class MakeUpOrderBranchDetailSaveDTOModel extends ApiCloudObject {
     private BigDecimal itemMakeUpPrice;
     @ApiCloudField(value="item_memo", example="备注")
     private String itemMemo;
+    @ApiCloudField(value="item_tax")
+    private BigDecimal itemTax;
+    @ApiCloudField(value="item_tax_money")
+    private BigDecimal itemTaxMoney;
 }

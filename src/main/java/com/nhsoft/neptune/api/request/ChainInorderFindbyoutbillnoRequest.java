@@ -13,7 +13,7 @@ import com.nhsoft.neptune.api.domain.InOrderV2DTOModel;
 import java.util.*;
 
 /**
- * findByOutBillNo_2请求类
+ * findByOutBillNo_4请求类
  * 根据外部单号查询调入单
  */
 public class ChainInorderFindbyoutbillnoRequest implements ApiCloudRequest<InOrderOutBillNoFindDTOModel, List<InOrderV2DTOModel>> {

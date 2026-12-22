@@ -10,7 +10,7 @@ import com.nhsoft.neptune.api.domain.ClientCollectionVOModel;
 import java.util.*;
 
 /**
- * update_34请求类
+ * update_35请求类
  * 客户收款单修改
  */
 public class ClientCollectionUpdateRequest implements ApiCloudRequest<WhsClientCollectionUpdateDTOModel, ClientCollectionVOModel> {

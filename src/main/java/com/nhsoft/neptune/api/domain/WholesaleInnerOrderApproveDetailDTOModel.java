@@ -23,6 +23,8 @@ public class WholesaleInnerOrderApproveDetailDTOModel extends ApiCloudObject {
     private Integer itemNum;
     @ApiCloudField(value="批复数量（小数点3位）", example="1.22", required=true)
     private BigDecimal itemUseQty;
+    @ApiCloudField(value="常用价格", example="20.0")
+    private BigDecimal itemUsePrice;
     @ApiCloudField(value="批次号", example="648135487")
     private String innerOrderDetailLotNumber;
     @ApiCloudField(value="生产日期", example="2022-01-01")

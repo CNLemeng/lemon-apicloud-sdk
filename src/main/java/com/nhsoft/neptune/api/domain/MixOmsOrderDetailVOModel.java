@@ -18,30 +18,30 @@ import lombok.EqualsAndHashCode;
 @EqualsAndHashCode(callSuper = true)
 public class MixOmsOrderDetailVOModel extends ApiCloudObject {
 
-    @ApiCloudField(value="ama_item_id")
+    @ApiCloudField(value="进销存商品编号", example="")
     private String amaItemId;
-    @ApiCloudField(value="id")
+    @ApiCloudField(value="商品编号")
     private Integer id;
     @ApiCloudField(value="is_giveaway")
     private Boolean isGiveaway;
     @ApiCloudField(value="num")
     private Integer num;
-    @ApiCloudField(value="payment", example="1.0")
+    @ApiCloudField(value="支付金额", example="1.0")
     private BigDecimal payment;
-    @ApiCloudField(value="price", example="5.0")
+    @ApiCloudField(value="单价", example="5.0")
     private BigDecimal price;
-    @ApiCloudField(value="refund_status")
+    @ApiCloudField(value="退款状态")
     private Integer refundStatus;
-    @ApiCloudField(value="refunded_num")
+    @ApiCloudField(value="退款编号")
     private Integer refundedNum;
-    @ApiCloudField(value="spec_name")
+    @ApiCloudField(value="规格名称", example="")
     private String specName;
     @ApiCloudField(value="title")
     private String title;
     @ApiCloudField(value="total_ama_num")
     private BigDecimal totalAmaNum;
-    @ApiCloudField(value="total_fee")
+    @ApiCloudField(value="总费用")
     private BigDecimal totalFee;
-    @ApiCloudField(value="remark")
+    @ApiCloudField(value="备注", example="")
     private String remark;
 }

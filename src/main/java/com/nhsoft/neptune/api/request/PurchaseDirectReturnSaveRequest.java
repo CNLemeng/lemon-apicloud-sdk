@@ -10,8 +10,8 @@ import com.nhsoft.neptune.api.domain.DirectPurchaseReturnVOModel;
 import java.util.*;
 
 /**
- * save_20请求类
- * 供应商直退单保存或修改
+ * save_23请求类
+ * 供应商直退单保存
  */
 public class PurchaseDirectReturnSaveRequest implements ApiCloudRequest<DirectPurchaseReturnSaveDTOModel, DirectPurchaseReturnVOModel> {
 

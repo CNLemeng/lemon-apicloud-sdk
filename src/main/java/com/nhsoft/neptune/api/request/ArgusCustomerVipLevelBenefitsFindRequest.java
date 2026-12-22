@@ -11,7 +11,7 @@ import com.nhsoft.neptune.api.domain.VipLevelBenefitsVOModel;
 import java.util.*;
 
 /**
- * find_54请求类
+ * find_57请求类
  * 会员等级权益查询
  */
 public class ArgusCustomerVipLevelBenefitsFindRequest implements ApiCloudRequest<Void, List<VipLevelBenefitsVOModel>> {

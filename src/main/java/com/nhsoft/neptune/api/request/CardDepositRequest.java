@@ -11,7 +11,7 @@ import java.util.*;
 
 /**
  * cardOnlineDeposit请求类
- * 线上存款
+ * 储值卡存款
  */
 public class CardDepositRequest implements ApiCloudRequest<CardOnlineDepositV2DTOModel, CardDepositV2DTOModel> {
 

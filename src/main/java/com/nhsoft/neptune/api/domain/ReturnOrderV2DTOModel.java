@@ -72,6 +72,8 @@ public class ReturnOrderV2DTOModel extends ApiCloudObject {
     private String returnOrderCurrencyIso;
     @ApiCloudField(value="请求UUID，同一制单请求重试时保持不变", example="")
     private String returnOrderUuid;
+    @ApiCloudField(value="成本金额")
+    private BigDecimal returnOrderCostMoney;
     @ApiCloudField(value="退货明细", example="")
     private List<ReturnOrderDetailV2DTOModel> returnOrderDetails;
 }

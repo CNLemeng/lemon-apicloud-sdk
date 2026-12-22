@@ -52,4 +52,6 @@ public class StoreItemSupplierV2DTOModel extends ApiCloudObject {
     private Integer storeItemSupplierPurchasePeriod;
     @ApiCloudField(value="是否删除", example="false")
     private Boolean storeItemSupplierDelTag;
+    @ApiCloudField(value="最后更新时间", example="")
+    private String storeItemSupplierEditTime;
 }

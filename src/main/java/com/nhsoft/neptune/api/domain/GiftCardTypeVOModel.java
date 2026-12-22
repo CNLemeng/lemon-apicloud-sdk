@@ -29,4 +29,8 @@ public class GiftCardTypeVOModel extends ApiCloudObject {
     private Boolean enable;
     @ApiCloudField(value="背景图片", example="")
     private List<GiftCardBackgroundDTOModel> cardFaceBackgrounds;
+    @ApiCloudField(value="apply_branch_type", example="ALL")
+    private String applyBranchType;
+    @ApiCloudField(value="branch_ids")
+    private List<Integer> branchIds;
 }

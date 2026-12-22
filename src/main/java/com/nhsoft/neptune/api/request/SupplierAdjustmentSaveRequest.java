@@ -10,7 +10,7 @@ import com.nhsoft.neptune.api.domain.SupplierAdjustmentFullyVOModel;
 import java.util.*;
 
 /**
- * save_17请求类
+ * save_19请求类
  * 供应商调价单新增
  */
 public class SupplierAdjustmentSaveRequest implements ApiCloudRequest<SupplierAdjustmentSaveDTOModel, SupplierAdjustmentFullyVOModel> {

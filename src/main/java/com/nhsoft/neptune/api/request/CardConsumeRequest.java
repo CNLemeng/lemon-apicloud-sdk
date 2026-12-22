@@ -11,7 +11,7 @@ import java.util.*;
 
 /**
  * cardOnlineConsume请求类
- * 线上消费
+ * 储值卡消费
  */
 public class CardConsumeRequest implements ApiCloudRequest<CardOnlineConsumeV2DTOModel, CardConsumeVOModel> {
 

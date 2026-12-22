@@ -64,4 +64,10 @@ public class PromotionOrderPosItemPromotionVOModel extends ApiCloudObject {
     private String promotionOrderEndTime;
     @ApiCloudField(value="单据未按周配置生效周期时为空", example="星期一、二、六")
     private String weekCycle;
+    @ApiCloudField(value="明细促销进价乘以换算率，未配置时为空")
+    private BigDecimal policyCostWithUseRate;
+    @ApiCloudField(value="promotion_order_audit_time", example="2026-09-30 09:30:00")
+    private String promotionOrderAuditTime;
+    @ApiCloudField(value="promotion_order_create_time", example="2026-09-30 09:00:00")
+    private String promotionOrderCreateTime;
 }

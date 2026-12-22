@@ -10,7 +10,7 @@ import com.nhsoft.neptune.api.domain.WhsOtherInComeFullyVOModel;
 import java.util.*;
 
 /**
- * audit_22请求类
+ * audit_23请求类
  * 批发其他收入读取
  */
 public class WhsOtherIncomeReadRequest implements ApiCloudRequest<WhsOtherInComeReadDTOModel, WhsOtherInComeFullyVOModel> {

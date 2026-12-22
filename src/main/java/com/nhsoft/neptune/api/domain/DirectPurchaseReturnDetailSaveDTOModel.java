@@ -46,6 +46,10 @@ public class DirectPurchaseReturnDetailSaveDTOModel extends ApiCloudObject {
     private String itemLotNumber;
     @ApiCloudField(value="item_memo")
     private String itemMemo;
+    @ApiCloudField(value="item_confirm_return_use_qty")
+    private BigDecimal itemConfirmReturnUseQty;
+    @ApiCloudField(value="item_confirm_present_use_qty")
+    private BigDecimal itemConfirmPresentUseQty;
     @ApiCloudField(value="item_lot")
     private ItemLotDTOModel itemLot;
 }
